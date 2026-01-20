@@ -1,0 +1,16 @@
+Task 03: Port Validator (Integers & Logic)
+
+Scenario:
+A firewall script receives a port as a string "8080".
+
+Goal:
+Convert the string to an integer and check if it is within the valid range (1–65535). Print "Valid" or "Invalid".
+
+DevOps Value:
+Input validation for automation tools.
+
+Example:
+Input: "8080"
+Output: "Valid"
+Input: "70000"
+Output: "Invalid"

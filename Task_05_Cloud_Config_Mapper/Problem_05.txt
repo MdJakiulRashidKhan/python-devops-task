@@ -1,0 +1,14 @@
+Task 05: Cloud Config Mapper (Dictionaries)
+
+Scenario:
+Create a dictionary representing a Virtual Machine with keys: id, ip, status, and region.
+
+Goal:
+Update the status from "running" to "stopped" and add a new key called instance_type with value "t3.large".
+
+DevOps Value:
+Mimicking JSON responses from AWS/Azure/GCP APIs.
+
+Example:
+Input: {"id": "vm-101", "ip": "192.168.1.10", "status": "running", "region": "ap-south-1"}
+Output: {"id": "vm-101", "ip": "192.168.1.10", "status": "stopped", "region": "ap-south-1", "instance_type": "t3.large"}

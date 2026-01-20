@@ -1,0 +1,14 @@
+Task 06: Log File Duplicator (OS & Shutil)
+
+Scenario:
+You need to test a new log-parsing script without ruining the original files.
+
+Goal:
+Create 5 copies of a file named app.log named app_1.log, app_2.log, ..., app_5.log.
+
+DevOps Value:
+Generating "mock data" for testing pipelines.
+
+Example:
+If app.log exists, after script runs:
+app_1.log, app_2.log, app_3.log, app_4.log, app_5.log

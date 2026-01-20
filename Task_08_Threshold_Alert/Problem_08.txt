@@ -1,0 +1,14 @@
+Task 08: Threshold Alert (Floats & Strings)
+
+Scenario:
+Your monitoring tool returns a CPU load of 0.88.
+
+Goal:
+Format this float as a percentage string (e.g., "88%") using f-strings.
+
+DevOps Value:
+Creating human-readable alerts for Slack or Email.
+
+Example:
+Input: 0.88
+Output: "88%"

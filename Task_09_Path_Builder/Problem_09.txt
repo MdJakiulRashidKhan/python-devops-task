@@ -1,0 +1,14 @@
+Task 09: Path Builder (Pathlib/OS)
+
+Scenario:
+You are working on a script that must run on both Windows and Linux.
+
+Goal:
+Use os.path.join to combine base_dir = "/var/log", app_name = "nginx", filename = "access.log" into one valid path.
+
+DevOps Value:
+Avoiding "Hardcoded Path" bugs.
+
+Example:
+Input: base_dir="/var/log", app_name="nginx", filename="access.log"
+Output: "/var/log/nginx/access.log"

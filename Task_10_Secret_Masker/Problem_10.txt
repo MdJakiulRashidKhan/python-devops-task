@@ -1,0 +1,14 @@
+Task 10: Secret Masker (Slicing)
+
+Scenario:
+You accidentally printed an API Key to the console: AKIA1234567890EXAMPLE.
+
+Goal:
+Use slicing to print only the first 4 characters followed by asterisks (e.g., AKIA**********).
+
+DevOps Value:
+Security and compliance in logging.
+
+Example:
+Input: "AKIA1234567890EXAMPLE"
+Output: "AKIA***************"

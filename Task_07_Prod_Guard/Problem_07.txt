@@ -1,0 +1,16 @@
+Task 07: Prod Guard (Booleans & Conditionals)
+
+Scenario:
+A script is about to delete data.
+
+Goal:
+Create a variable env = "production". Print "Executing Delete" only if env is NOT "production"; otherwise print "Access Denied: Cannot delete in Prod!"
+
+DevOps Value:
+Implementing safety "gates" in CI/CD pipelines.
+
+Example:
+Input: env = "production"
+Output: "Access Denied: Cannot delete in Prod!"
+Input: env = "staging"
+Output: "Executing Delete"

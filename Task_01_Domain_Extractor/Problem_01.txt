@@ -1,0 +1,14 @@
+Task 01: Domain Extractor (Slicing & Strings)
+
+Scenario:
+You have a list of web URLs.
+
+Goal:
+Create a script that takes the URL https://api.github.com/v3 and extracts just the domain name (github.com) using slicing or split().
+
+DevOps Value:
+Parsing logs to see which external services your app is calling.
+
+Example:
+Input: https://api.github.com/v3
+Output: github.com

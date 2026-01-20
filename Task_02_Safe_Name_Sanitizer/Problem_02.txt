@@ -1,0 +1,14 @@
+Task 02: Safe Name Sanitizer (Strings)
+
+Scenario:
+A user wants to create a cloud bucket named "My Project Backup". Cloud providers don't allow spaces or uppercase letters.
+
+Goal:
+Strip whitespace, replace spaces with hyphens, and convert to lowercase.
+
+DevOps Value:
+Standardizing resource names in Terraform/Cloud scripts.
+
+Example:
+Input: " My Project Backup "
+Output: "my-project-backup"
